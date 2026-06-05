@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Solar Bala | Solar Panel Enquiry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-label="Loading Solar Bala"><span></span><p>Solar Bala</p></div>
+  <div class="mouse-light" aria-hidden="true"></div>
+  <header class="glass-nav">
+    <a class="brand" href="home.html"><span class="brand-icon">SB</span><span><strong>Solar Bala</strong><small>Panel Manufacturing</small></span></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-banner reveal">
+      <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=85" alt="Solar Bala contact banner with solar panels">
+      <div>
+        <p class="eyebrow">Contact sales and support</p>
+        <h1>Professional solar panel enquiries for dealers, EPC teams, and project buyers.</h1>
+      </div>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Contact Solar Bala</p>
+        <h1>Send your requirement for solar panels, dealership, or bulk project supply.</h1>
+        <p>Share your project size, target wattage, location, enquiry type, and timeline. Our team will suggest suitable modules and next steps.</p>
+        <div class="info-grid">
+          <article><span>Address</span><strong>Solar Bala Manufacturing Hub, Sanand Industrial Estate, Ahmedabad, Gujarat 382110</strong></article>
+          <article><span>Phone</span><strong>+91 98765 43210</strong></article>
+          <article><span>Email</span><strong>sales@solarbala.example</strong></article>
+          <article><span>Business hours</span><strong>Mon - Sat, 9:30 AM - 6:30 PM</strong></article>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <label>Full name<input type="text" name="name" required minlength="3" placeholder="Your full name"></label>
+          <label>Phone number<input type="tel" name="phone" required pattern="[0-9+\s-]{8,}" placeholder="+91 98765 43210"></label>
+        </div>
+        <div class="form-row">
+          <label>Email<input type="email" name="email" required placeholder="you@example.com"></label>
+          <label>Enquiry type<select name="type" required><option value="">Select enquiry</option><option>Residential rooftop panels</option><option>Commercial project panels</option><option>Agriculture solar panels</option><option>Dealer partnership</option><option>Bulk EPC order</option><option>Custom OEM panels</option></select></label>
+        </div>
+        <div class="form-row">
+          <label>Required capacity<input type="text" name="capacity" placeholder="Example: 50 kW or 500 panels"></label>
+          <label>Delivery city<input type="text" name="city" placeholder="City / State"></label>
+        </div>
+        <label>Project details<textarea name="message" rows="6" required minlength="15" placeholder="Tell us about panel type, site, quantity, budget, and purchase timeline"></textarea></label>
+        <button class="btn primary" type="submit">Submit Enquiry</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section map-section">
+      <div class="map-box reveal">
+        <div class="map-pin">SB</div>
+        <div>
+          <p class="eyebrow">Factory location</p>
+          <h2>Ahmedabad manufacturing and dispatch support center.</h2>
+          <p>The map-style box represents our manufacturing hub, dealer coordination office, and dispatch planning desk.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section office-locations">
+      <div class="section-head reveal"><p class="eyebrow">Office locations</p><h2>Regional coordination for rooftop, commercial, and agriculture buyers.</h2></div>
+      <div class="location-grid">
+        <article class="location-card reveal"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Ahmedabad rooftop solar support"><h3>Ahmedabad Factory</h3><p>Manufacturing, testing, dispatch, and bulk order coordination.</p></article>
+        <article class="location-card reveal"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="Commercial solar city support"><h3>Mumbai Desk</h3><p>Commercial rooftop, institutional procurement, and project sales support.</p></article>
+        <article class="location-card reveal"><img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=80" alt="Agriculture solar support"><h3>Jaipur Desk</h3><p>Agriculture pump, farm solar, and rural dealer network support.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal"><p class="eyebrow">Contact FAQ</p><h2>Questions customers ask before sending an enquiry.</h2></div>
+      <div class="faq-list">
+        <button class="faq-item reveal" type="button"><span>Can I get a dealer price list?</span><p>Yes. Share your city, expected monthly volume, and business details. Our sales team will coordinate model-wise dealer pricing.</p></button>
+        <button class="faq-item reveal" type="button"><span>Do you supply panels for EPC projects?</span><p>Yes. We support bulk quantities, technical data sheets, test reports, and dispatch planning for EPC procurement teams.</p></button>
+        <button class="faq-item reveal" type="button"><span>What details should I include in my enquiry?</span><p>Include panel type, capacity, project location, quantity, expected timeline, and whether you need residential, commercial, agriculture, dealer, or custom panels.</p></button>
+        <button class="faq-item reveal" type="button"><span>How quickly will Solar Bala respond?</span><p>Most enquiries receive an initial response within one working day, depending on project complexity and documentation requirements.</p></button>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp" href="https://wa.me/919876543210?text=Hello%20Solar%20Bala%2C%20I%20want%20a%20solar%20panel%20quote" target="_blank" rel="noopener" aria-label="Chat with Solar Bala on WhatsApp">WA</a>
+  <footer class="footer">
+    <p class="footer-credit">Designed &amp; Developed by <a href="https://violavizn.com/" target="_blank" rel="noopener noreferrer">ViolaVizn</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
